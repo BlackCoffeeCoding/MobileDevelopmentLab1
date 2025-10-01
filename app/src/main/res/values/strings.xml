@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">CoffeeShop</string>
+    <string name="skip">Пропустить</string>
+    <string name="next">Далее</string>
+    <string name="sign_in">Вход</string>
+    <string name="sign_up">Регистрация</string>
+    <string name="email">Email</string>
+    <string name="password">Пароль</string>
+    <string name="name">Имя</string>
+    <string name="no_account_sign_up">Нет аккаунта? Зарегистрируйтесь</string>
+</resources>
